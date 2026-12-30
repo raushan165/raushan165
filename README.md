@@ -28,8 +28,8 @@
 
 | Project | Description |
 |---|---|
-| [Admission-Sathi](https://github.com/raushan165/ADMISSION-SATHI) | Add a short description |
-| [RepoLens](https://github.com/raushan165/RepoLens) | Add a short description |
+| [Admission-Sathi](https://github.com/raushan165/ADMISSION-SATHI) | A web platform designed to help students explore college admissions and navigate the admission process. |
+| [RepoLens](https://github.com/raushan165/RepoLens) | A developer tool designed to provide clear insights into GitHub repositories and help users explore project information. |
 
 ## 📫 Connect With Me
 
