@@ -15,7 +15,7 @@
 - 💻 Interested in web development and software engineering
 - 🌱 Currently improving my JavaScript and development skills
 - 📍 Phagwara, Punjab, India
-- 🤝 Open to internships and meaningful collaborations
+- 🤝 Open to internships and collaborations
 
 ## 🛠️ Tech Stack
 
@@ -28,12 +28,11 @@
 
 | Project | Description |
 |---|---|
-| [Admission-Sathi](https://github.com/raushan165/ADMISSION-SATHI) | Add a one-line description |
-| [RepoLens](https://github.com/raushan165/RepoLens) | Add a one-line description |
-| [Portfolio](https://github.com/raushan165/Portfolio) | Personal developer portfolio |
+| [Admission-Sathi](https://github.com/raushan165/ADMISSION-SATHI) | Add a short description |
+| [RepoLens](https://github.com/raushan165/RepoLens) | Add a short description |
 
 ## 📫 Connect With Me
 
-- LinkedIn: ADD_LINK
-- Portfolio: ADD_LINK
-- Email: ADD_EMAIL
+- 💼 [LinkedIn](https://www.linkedin.com/in/raushan-kumar-v08)
+- 🌐 [Portfolio](https://raushan-kumar-v08.vercel.app/)
+- 📧 raushankumar261186@gmail.com
